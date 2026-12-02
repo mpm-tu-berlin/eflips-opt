@@ -1,6 +1,6 @@
 [project]
 name = "eflips-opt"
-version = "2.1.0"
+version = "2.1.1"
 description = "A collection of pre-simulation optimization algorithms for eFLIPS."
 authors = [
     { name = "Ludger Heide", email = "ludger.heide@tu-berlin.de" },
@@ -14,7 +14,7 @@ dependencies = [
     "pandas (>=2.1, <3.0)",
     "shapely (>=2.0.3, <3.0)",
     "openrouteservice (>=2.3.3, <3.0)",
-    "gurobipy (>=12.0.1, <13.0) ; python_version < '3.14'",
+    "gurobipy (>=12.0.1, <14.0) ; python_version < '3.14'",
     "gurobipy (>=13.0.1, <14.0) ; python_version == '3.14'",
     "pyomo (>=6.7.1, <7.0)",
     "numpy (>=1.26.4, <3.0)",
